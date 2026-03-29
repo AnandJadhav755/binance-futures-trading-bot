@@ -1,0 +1,36 @@
+2026-03-29 10:25:59,357 - root - INFO - Starting trading bot CLI
+2026-03-29 10:25:59,359 - bot.client - INFO - Binance Futures Testnet client initialized.
+2026-03-29 10:25:59,360 - bot.client - DEBUG - Making GET request to https://testnet.binancefuture.com/fapi/v1/account with params: {'timestamp': 1774760159360, 'recvWindow': 5000, 'signature': '1ff2ee59420aceda8b408cfde586c66e9ff5cd293cde06a12a52986ad894838f'}
+2026-03-29 10:25:59,365 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-03-29 10:25:59,609 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "GET /fapi/v1/account?timestamp=1774760159360&recvWindow=5000&signature=1ff2ee59420aceda8b408cfde586c66e9ff5cd293cde06a12a52986ad894838f HTTP/1.1" 404 None
+2026-03-29 10:25:59,610 - bot.client - DEBUG - Response status: 404
+2026-03-29 10:25:59,610 - bot.client - DEBUG - Response body: {"code":-5000,"msg":"Path /fapi/v1/account, Method GET is invalid"}
+2026-03-29 10:25:59,610 - bot.client - ERROR - API request failed: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account?timestamp=1774760159360&recvWindow=5000&signature=1ff2ee59420aceda8b408cfde586c66e9ff5cd293cde06a12a52986ad894838f
+2026-03-29 10:25:59,610 - bot.client - ERROR - Response: {"code":-5000,"msg":"Path /fapi/v1/account, Method GET is invalid"}
+2026-03-29 10:25:59,612 - bot.client - ERROR - Failed to get balance: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account?timestamp=1774760159360&recvWindow=5000&signature=1ff2ee59420aceda8b408cfde586c66e9ff5cd293cde06a12a52986ad894838f
+2026-03-29 10:25:59,612 - root - INFO - Connected. USDT balance: 0.0
+2026-03-29 10:25:59,612 - bot.orders - INFO - Placing order: BTCUSDT BUY MARKET qty=0.002 price=None
+2026-03-29 10:25:59,612 - bot.client - INFO - Placing order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-03-29 10:25:59,612 - bot.client - DEBUG - Making POST request to https://testnet.binancefuture.com/fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1774760159612, 'recvWindow': 5000, 'signature': '7fb74eb0e81731d6eaa4fedae44e0484dd02664f90ed7397735abecaf14d34cd'}
+2026-03-29 10:25:59,761 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.002&timestamp=1774760159612&recvWindow=5000&signature=7fb74eb0e81731d6eaa4fedae44e0484dd02664f90ed7397735abecaf14d34cd HTTP/1.1" 200 None
+2026-03-29 10:25:59,761 - bot.client - DEBUG - Response status: 200
+2026-03-29 10:25:59,762 - bot.client - DEBUG - Response body: {"orderId":13004442571,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"TsEK7JaaESf2E3yAAAkmOm","price":"0.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1774760159697}
+2026-03-29 10:25:59,762 - root - INFO - Order placed successfully.
+2026-03-29 10:26:06,523 - root - INFO - Starting trading bot CLI
+2026-03-29 10:26:06,525 - bot.client - INFO - Binance Futures Testnet client initialized.
+2026-03-29 10:26:06,526 - bot.client - DEBUG - Making GET request to https://testnet.binancefuture.com/fapi/v1/account with params: {'timestamp': 1774760166525, 'recvWindow': 5000, 'signature': '1c922eb2b1a518fc16aa38d5182a30219506dc7cdda6bb6ecfa6ff883a916161'}
+2026-03-29 10:26:06,530 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-03-29 10:26:06,731 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "GET /fapi/v1/account?timestamp=1774760166525&recvWindow=5000&signature=1c922eb2b1a518fc16aa38d5182a30219506dc7cdda6bb6ecfa6ff883a916161 HTTP/1.1" 404 None
+2026-03-29 10:26:06,733 - bot.client - DEBUG - Response status: 404
+2026-03-29 10:26:06,733 - bot.client - DEBUG - Response body: {"code":-5000,"msg":"Path /fapi/v1/account, Method GET is invalid"}
+2026-03-29 10:26:06,733 - bot.client - ERROR - API request failed: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account?timestamp=1774760166525&recvWindow=5000&signature=1c922eb2b1a518fc16aa38d5182a30219506dc7cdda6bb6ecfa6ff883a916161
+2026-03-29 10:26:06,733 - bot.client - ERROR - Response: {"code":-5000,"msg":"Path /fapi/v1/account, Method GET is invalid"}
+2026-03-29 10:26:06,734 - bot.client - ERROR - Failed to get balance: 404 Client Error: Not Found for url: https://testnet.binancefuture.com/fapi/v1/account?timestamp=1774760166525&recvWindow=5000&signature=1c922eb2b1a518fc16aa38d5182a30219506dc7cdda6bb6ecfa6ff883a916161
+2026-03-29 10:26:06,734 - root - INFO - Connected. USDT balance: 0.0
+2026-03-29 10:26:06,734 - bot.orders - INFO - Placing order: BTCUSDT SELL LIMIT qty=0.002 price=100000.0
+2026-03-29 10:26:06,735 - bot.client - INFO - Placing order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 100000.0, 'timeInForce': 'GTC'}
+2026-03-29 10:26:06,735 - bot.client - DEBUG - Making POST request to https://testnet.binancefuture.com/fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 100000.0, 'timeInForce': 'GTC', 'timestamp': 1774760166735, 'recvWindow': 5000, 'signature': '58c663001f43ef678ce59df92f6f746228d3f73b49a5f8ff5519fcee2c0c1e78'}
+2026-03-29 10:26:07,007 - urllib3.connectionpool - DEBUG - https://testnet.binancefuture.com:443 "POST /fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.002&price=100000.0&timeInForce=GTC&timestamp=1774760166735&recvWindow=5000&signature=58c663001f43ef678ce59df92f6f746228d3f73b49a5f8ff5519fcee2c0c1e78 HTTP/1.1" 200 None
+2026-03-29 10:26:07,007 - bot.client - DEBUG - Response status: 200
+2026-03-29 10:26:07,008 - bot.client - DEBUG - Response body: {"orderId":13004442715,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"C0VyAK8VmXJ2Vwz6h3Bktd","price":"100000.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1774760166821}
+2026-03-29 10:26:07,010 - root - INFO - Order placed successfully.
